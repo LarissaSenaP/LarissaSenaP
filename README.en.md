@@ -30,40 +30,48 @@ I am especially interested in automation, tool development, data analysis and so
 
 **Industrial systems**
 
-<img src="assets/selos/mes.svg" alt="MES" height="30">
-<img src="assets/selos/producao-en.svg" alt="Production control" height="30">
-<img src="assets/selos/rastreabilidade-en.svg" alt="Industrial traceability" height="30">
-<img src="assets/selos/plc.svg" alt="PLC" height="30">
-<img src="assets/selos/opc.svg" alt="OPC" height="30">
-<img src="assets/selos/continuidade-en.svg" alt="Operational continuity" height="30">
+<p>
+  <img src="assets/selos/mes.svg" alt="MES" height="30">
+  <img src="assets/selos/producao-en.svg" alt="Production control" height="30">
+  <img src="assets/selos/rastreabilidade-en.svg" alt="Industrial traceability" height="30">
+  <img src="assets/selos/plc.svg" alt="PLC" height="30">
+  <img src="assets/selos/opc.svg" alt="OPC" height="30">
+  <img src="assets/selos/continuidade-en.svg" alt="Operational continuity" height="30">
+</p>
 
 **Data and diagnostics**
 
-<img src="assets/selos/sql-server.svg" alt="SQL Server" height="30">
-<img src="assets/selos/logs-en.svg" alt="Log analysis" height="30">
-<img src="assets/selos/causa-raiz-en.svg" alt="Root cause analysis" height="30">
-<img src="assets/selos/validacao-en.svg" alt="Data validation" height="30">
+<p>
+  <img src="assets/selos/sql-server.svg" alt="SQL Server" height="30">
+  <img src="assets/selos/logs-en.svg" alt="Log analysis" height="30">
+  <img src="assets/selos/causa-raiz-en.svg" alt="Root cause analysis" height="30">
+  <img src="assets/selos/validacao-en.svg" alt="Data validation" height="30">
+</p>
 
 **Monitoring and ITSM**
 
-<img src="assets/selos/zabbix.svg" alt="Zabbix" height="30">
-<img src="assets/selos/grafana.svg" alt="Grafana" height="30">
-<img src="assets/selos/servicenow.svg" alt="ServiceNow" height="30">
-<img src="assets/selos/jira.svg" alt="Jira" height="30">
-<img src="assets/selos/itil.svg" alt="ITIL" height="30">
-<img src="assets/selos/sla-kpi-en.svg" alt="SLAs and KPIs" height="30">
-<img src="assets/selos/suporte-en.svg" alt="L1, L2 and L3 support" height="30">
+<p>
+  <img src="assets/selos/zabbix.svg" alt="Zabbix" height="30">
+  <img src="assets/selos/grafana.svg" alt="Grafana" height="30">
+  <img src="assets/selos/servicenow.svg" alt="ServiceNow" height="30">
+  <img src="assets/selos/jira.svg" alt="Jira" height="30">
+  <img src="assets/selos/itil.svg" alt="ITIL" height="30">
+  <img src="assets/selos/sla-kpi-en.svg" alt="SLAs and KPIs" height="30">
+  <img src="assets/selos/suporte-en.svg" alt="L1, L2 and L3 support" height="30">
+</p>
 
 **Infrastructure and automation**
 
-<img src="assets/selos/powershell.svg" alt="PowerShell" height="30">
-<img src="assets/selos/windows.svg" alt="Windows" height="30">
-<img src="assets/selos/redes-en.svg" alt="Networking" height="30">
-<img src="assets/selos/microsoft-365.svg" alt="Microsoft 365" height="30">
-<img src="assets/selos/google-workspace.svg" alt="Google Workspace" height="30">
-<img src="assets/selos/html.svg" alt="HTML" height="30">
-<img src="assets/selos/css.svg" alt="CSS" height="30">
-<img src="assets/selos/javascript.svg" alt="JavaScript" height="30">
+<p>
+  <img src="assets/selos/powershell.svg" alt="PowerShell" height="30">
+  <img src="assets/selos/windows.svg" alt="Windows" height="30">
+  <img src="assets/selos/redes-en.svg" alt="Networking" height="30">
+  <img src="assets/selos/microsoft-365.svg" alt="Microsoft 365" height="30">
+  <img src="assets/selos/google-workspace.svg" alt="Google Workspace" height="30">
+  <img src="assets/selos/html.svg" alt="HTML" height="30">
+  <img src="assets/selos/css.svg" alt="CSS" height="30">
+  <img src="assets/selos/javascript.svg" alt="JavaScript" height="30">
+</p>
 
 ## 🚀 My technology journey
 
