@@ -9,61 +9,57 @@
 
 ## 🛠️ Competências e tecnologias
 
-**Sistemas industriais**
-
-<p>
-  <img src="assets/selos/mes.svg" alt="MES" height="30">
-  <img src="assets/selos/producao.svg" alt="Controle de produção" height="30">
-  <img src="assets/selos/rastreabilidade.svg" alt="Rastreabilidade industrial" height="30">
-  <img src="assets/selos/plc.svg" alt="PLC" height="30">
-  <img src="assets/selos/opc.svg" alt="OPC" height="30">
-  <img src="assets/selos/continuidade.svg" alt="Continuidade operacional" height="30">
-</p>
-
-**Dados e diagnóstico**
-
-<p>
-  <img src="assets/selos/sql-server.svg" alt="SQL Server" height="30">
-  <img src="assets/selos/logs.svg" alt="Análise de logs" height="30">
-  <img src="assets/selos/causa-raiz.svg" alt="Causa raiz" height="30">
-  <img src="assets/selos/validacao.svg" alt="Validação de dados" height="30">
-</p>
-
-**Monitoramento e ITSM**
-
-<p>
-  <img src="assets/selos/zabbix.svg" alt="Zabbix" height="30">
-  <img src="assets/selos/grafana.svg" alt="Grafana" height="30">
-  <img src="assets/selos/servicenow.svg" alt="ServiceNow" height="30">
-  <img src="assets/selos/jira.svg" alt="Jira" height="30">
-  <img src="assets/selos/itil.svg" alt="ITIL" height="30">
-  <img src="assets/selos/sla-kpi.svg" alt="SLAs e KPIs" height="30">
-  <img src="assets/selos/suporte.svg" alt="Suporte N1, N2 e N3" height="30">
-</p>
-
-**Infraestrutura e automação**
-
-<p>
-  <img src="assets/selos/powershell.svg" alt="PowerShell" height="30">
-  <img src="assets/selos/windows.svg" alt="Windows" height="30">
-  <img src="assets/selos/redes.svg" alt="Redes" height="30">
-  <img src="assets/selos/microsoft-365.svg" alt="Microsoft 365" height="30">
-  <img src="assets/selos/google-workspace.svg" alt="Google Workspace" height="30">
-  <img src="assets/selos/html.svg" alt="HTML" height="30">
-  <img src="assets/selos/css.svg" alt="CSS" height="30">
-  <img src="assets/selos/javascript.svg" alt="JavaScript" height="30">
-</p>
-
-## 🚀 Minha jornada tecnológica
-
-- Sistemas industriais e MES;
-- Automação com PowerShell;
-- SQL Server e análise de dados;
-- Monitoramento com Zabbix;
-- ServiceNow, ITIL e gestão de incidentes;
-- Infraestrutura, Windows e redes;
-- Dashboards e desenvolvimento de soluções;
-- Integrações e rastreabilidade industrial.
+<table>
+  <tr>
+    <td width="420" valign="top">
+      <p><strong>Sistemas industriais</strong></p>
+      <p>
+      <img src="assets/selos/mes.svg" alt="MES" height="30">
+      <img src="assets/selos/producao.svg" alt="Controle de produção" height="30">
+      <img src="assets/selos/rastreabilidade.svg" alt="Rastreabilidade industrial" height="30">
+      <img src="assets/selos/plc.svg" alt="PLC" height="30">
+      <img src="assets/selos/opc.svg" alt="OPC" height="30">
+      <img src="assets/selos/continuidade.svg" alt="Continuidade operacional" height="30">
+      </p>
+    </td>
+    <td width="420" valign="top">
+      <p><strong>Dados e diagnóstico</strong></p>
+      <p>
+      <img src="assets/selos/sql-server.svg" alt="SQL Server" height="30">
+      <img src="assets/selos/logs.svg" alt="Análise de logs" height="30">
+      <img src="assets/selos/causa-raiz.svg" alt="Causa raiz" height="30">
+      <img src="assets/selos/validacao.svg" alt="Validação de dados" height="30">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="420" valign="top">
+      <p><strong>Monitoramento e ITSM</strong></p>
+      <p>
+      <img src="assets/selos/zabbix.svg" alt="Zabbix" height="30">
+      <img src="assets/selos/grafana.svg" alt="Grafana" height="30">
+      <img src="assets/selos/servicenow.svg" alt="ServiceNow" height="30">
+      <img src="assets/selos/jira.svg" alt="Jira" height="30">
+      <img src="assets/selos/itil.svg" alt="ITIL" height="30">
+      <img src="assets/selos/sla-kpi.svg" alt="SLAs e KPIs" height="30">
+      <img src="assets/selos/suporte.svg" alt="Suporte N1, N2 e N3" height="30">
+      </p>
+    </td>
+    <td width="420" valign="top">
+      <p><strong>Infraestrutura e automação</strong></p>
+      <p>
+      <img src="assets/selos/powershell.svg" alt="PowerShell" height="30">
+      <img src="assets/selos/windows.svg" alt="Windows" height="30">
+      <img src="assets/selos/redes.svg" alt="Redes" height="30">
+      <img src="assets/selos/microsoft-365.svg" alt="Microsoft 365" height="30">
+      <img src="assets/selos/google-workspace.svg" alt="Google Workspace" height="30">
+      <img src="assets/selos/html.svg" alt="HTML" height="30">
+      <img src="assets/selos/css.svg" alt="CSS" height="30">
+      <img src="assets/selos/javascript.svg" alt="JavaScript" height="30">
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## Olá! Eu sou a Larissa Leiticia 👩‍💻
 
@@ -89,51 +85,91 @@ Tenho interesse especial por automação, desenvolvimento de ferramentas, análi
   <img src="assets/cartao-solucoes.svg" alt="Setores e soluções: 3 setores (automotivo, clube esportivo e comércio eletrônico); 2 ferramentas próprias em desenvolvimento." width="400">
 </p>
 
+## 🚀 Minha jornada tecnológica
+
+<table>
+  <tr>
+    <td width="420" valign="top">
+      <ul>
+      <li>Sistemas industriais e MES</li>
+      <li>Automação com PowerShell</li>
+      <li>SQL Server e análise de dados</li>
+      <li>Monitoramento com Zabbix</li>
+      </ul>
+    </td>
+    <td width="420" valign="top">
+      <ul>
+      <li>ServiceNow, ITIL e gestão de incidentes</li>
+      <li>Infraestrutura, Windows e redes</li>
+      <li>Dashboards e desenvolvimento de soluções</li>
+      <li>Integrações e rastreabilidade industrial</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 ## 💡 Projetos em destaque
 
 Versões demonstrativas em desenvolvimento, escritas do zero e com dados fictícios. As imagens são ilustrações da interface.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="420" valign="top">
       <img src="assets/central-monitoramento.svg" alt="Ilustração do painel com quatro monitores fictícios: fila normal, pasta em atenção, log normal e serviço crítico.">
       <h3>Central de Monitoramento</h3>
       <p><strong>Problema:</strong> Falhas espalhadas em filas, pastas, logs e serviços só aparecem quando alguém reclama.</p>
       <p><strong>Solução:</strong> Um painel web reúne as leituras, dispara alertas e guarda o histórico para relatórios.</p>
       <p><strong>Demonstra:</strong> PowerShell, JavaScript, monitoramento e análise de incidentes.</p>
+      <p><strong>Em desenvolvimento:</strong> validação do modo em rede, com HTTPS e login.</p>
     </td>
-    <td width="50%" valign="top">
+    <td width="420" valign="top">
       <img src="assets/central-suporte-ti.svg" alt="Ilustração do aplicativo com categorias à esquerda e o resultado fictício de um diagnóstico de rede à direita.">
       <h3>Central de Suporte de TI</h3>
       <p><strong>Problema:</strong> Cada atendimento repete os mesmos comandos, abertos um a um em lugares diferentes.</p>
       <p><strong>Solução:</strong> Um aplicativo para Windows organiza diagnósticos e correções por categoria e gera o relatório do atendimento.</p>
       <p><strong>Demonstra:</strong> PowerShell, Windows, redes e padronização do suporte.</p>
+      <p><strong>Em desenvolvimento:</strong> validação em outras versões do Windows.</p>
     </td>
   </tr>
 </table>
 
-## 🔧 Em desenvolvimento
-
-- **Central de Monitoramento:** validação do modo em rede, com HTTPS e login.
-- **Central de Suporte de TI:** validação em outras versões do Windows.
-
 ## 📈 Trajetória
 
-| Período | Cargo | Setor |
-|---|---|---|
-| out. 2026 – atual | Analista de Sistemas Júnior | Setor automotivo |
-| jan. 2026 – out. 2026 | Líder de Equipe | Setor automotivo |
-| nov. 2025 – jan. 2026 | Analista de Suporte Técnico N1 | Setor automotivo |
-| nov. 2025 | Técnico de Atendimento N1 | Clube esportivo |
-| jun. 2024 – ago. 2025 | Técnico de Suporte | Comércio eletrônico |
-| jun. 2024 – jul. 2025 | Analista de Redes | Comércio eletrônico |
+<table>
+  <tr>
+    <th width="220" align="left">Período</th>
+    <th width="360" align="left">Cargo</th>
+    <th width="260" align="left">Setor</th>
+  </tr>
+  <tr><td>out. 2026 – atual</td><td>Analista de Sistemas Júnior</td><td>Setor automotivo</td></tr>
+  <tr><td>jan. 2026 – out. 2026</td><td>Líder de Equipe</td><td>Setor automotivo</td></tr>
+  <tr><td>nov. 2025 – jan. 2026</td><td>Analista de Suporte Técnico N1</td><td>Setor automotivo</td></tr>
+  <tr><td>nov. 2025</td><td>Técnico de Atendimento N1</td><td>Clube esportivo</td></tr>
+  <tr><td>jun. 2024 – ago. 2025</td><td>Técnico de Suporte</td><td>Comércio eletrônico</td></tr>
+  <tr><td>jun. 2024 – jul. 2025</td><td>Analista de Redes</td><td>Comércio eletrônico</td></tr>
+</table>
 
 ## 🎓 Formação
 
-**Tecnólogo em Gestão da Tecnologia da Informação** (em andamento)<br>
-Estácio, junho de 2025 a julho de 2028
-
-**Cursos:** Introdução à Análise de Dados com Microsoft Power BI; Governança de TIC no contexto da transformação digital; Segurança da Informação; ITIL; Gestão de Pessoas; Leadership Communication.
+<table>
+  <tr>
+    <td width="420" valign="top">
+      <p><strong>Tecnólogo em Gestão da Tecnologia da Informação</strong> (em andamento)<br>
+      Estácio, junho de 2025 a julho de 2028</p>
+    </td>
+    <td width="420" valign="top">
+      <p><strong>Cursos</strong></p>
+      <ul>
+      <li>Introdução à Análise de Dados com Microsoft Power BI</li>
+      <li>Governança de TIC no contexto da transformação digital</li>
+      <li>Segurança da Informação</li>
+      <li>ITIL</li>
+      <li>Gestão de Pessoas</li>
+      <li>Leadership Communication</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ## 🧠 Quem sou além da tecnologia?
 
@@ -151,7 +187,6 @@ Desenvolver soluções tecnológicas que façam a diferença, compartilhar conhe
 
 ## 📌 Vamos conectar?
 
-- LinkedIn: [larissa-leiticia-6119b51b5](https://www.linkedin.com/in/larissa-leiticia-6119b51b5)
-- GitHub: [LarissaSenaP](https://github.com/LarissaSenaP)
+<p align="center">LinkedIn: <a href="https://www.linkedin.com/in/larissa-leiticia-6119b51b5">larissa-leiticia-6119b51b5</a> · GitHub: <a href="https://github.com/LarissaSenaP">LarissaSenaP</a></p>
 
-*Transformando conhecimento em soluções, desafios em aprendizado e ideias em tecnologia.*
+<p align="center"><em>Transformando conhecimento em soluções, desafios em aprendizado e ideias em tecnologia.</em></p>
