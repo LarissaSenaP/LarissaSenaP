@@ -2,7 +2,7 @@
 
 <img src="assets/banner.jpg" alt="Banner of Larissa Leiticia, Systems Analyst: industrial systems, monitoring and automation. Main skills: MES, SQL Server, Zabbix, PowerShell, ITIL, ServiceNow, Windows and Microsoft 365, networks and PLC and OPC integrations, data and log analysis, team leadership and management." width="100%">
 
-## Hi! I'm Larissa Sena 👩‍💻
+## Hi! I'm Larissa Leiticia 👩‍💻
 
 **Systems Analyst | Technology, Automation and Smart Solutions**
 

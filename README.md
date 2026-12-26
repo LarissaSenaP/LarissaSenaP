@@ -2,7 +2,7 @@
 
 <img src="assets/banner.jpg" alt="Banner de Larissa Leiticia, Analista de Sistemas: sistemas industriais, monitoramento e automação. Principais habilidades: MES, SQL Server, Zabbix, PowerShell, ITIL, ServiceNow, Windows e Microsoft 365, redes e integrações com PLC e OPC, análise de dados e logs, liderança e gestão de equipe." width="100%">
 
-## Olá! Eu sou a Larissa Sena 👩‍💻
+## Olá! Eu sou a Larissa Leiticia 👩‍💻
 
 **Analista de Sistemas | Tecnologia, Automação e Soluções Inteligentes**
 
