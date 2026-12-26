@@ -1,30 +1,13 @@
 **Português** | [English](README.en.md)
 
-<img src="assets/banner.jpg" alt="Banner de Larissa Leiticia, Analista de Sistemas: sistemas industriais, monitoramento e automação. Principais habilidades: MES, SQL Server, Zabbix, PowerShell, ITIL, ServiceNow, Windows e Microsoft 365, redes e integrações com PLC e OPC, análise de dados e logs, liderança e gestão de equipe." width="100%">
+## 🐍 Minhas contribuições
 
-<p align="center"><img src="assets/digitacao.svg" alt="Sustentação de sistemas industriais (MES), diagnóstico com SQL Server e logs, monitoramento com Zabbix e Grafana, automação com PowerShell." width="640"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-escuro.svg">
+  <img src="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-claro.svg" alt="Cobrinha animada percorrendo o gráfico de contribuições no GitHub." width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://larissasenap.github.io/"><img src="assets/selos/portfolio.svg" alt="Ver portfólio interativo" height="40"></a>
-  <a href="https://www.linkedin.com/in/larissa-leiticia-6119b51b5"><img src="assets/selos/linkedin.svg" alt="Falar no LinkedIn" height="40"></a>
-</p>
-
-## Olá! Eu sou a Larissa Leiticia 👩‍💻
-
-**Analista de Sistemas | Tecnologia, Automação e Soluções Inteligentes**
-
-Sou uma profissional movida pela curiosidade, pelo aprendizado contínuo e pelo desafio de transformar problemas em soluções.
-
-Minha trajetória na tecnologia é construída pela experiência prática, capacidade de adaptação e vontade de ir além do suporte tradicional. Acredito que a tecnologia deve simplificar processos, conectar pessoas e gerar resultados reais.
-
-Atualmente, atuo com sustentação de sistemas industriais, no ecossistema de manufatura, trabalhando com análise de incidentes, troubleshooting, integrações, rastreabilidade e continuidade operacional.
-
-Tenho interesse especial por automação, desenvolvimento de ferramentas, análise de dados e soluções que unem tecnologia e inteligência operacional.
-
-<p align="center">
-  <img src="assets/cartao-experiencia.svg" alt="Experiência: 6 experiências em TI desde junho de 2024; cerca de 16 pessoas lideradas em campo." width="400">
-  <img src="assets/cartao-solucoes.svg" alt="Setores e soluções: 3 setores (automotivo, clube esportivo e comércio eletrônico); 2 ferramentas próprias em desenvolvimento." width="400">
-</p>
+<img src="assets/sinal.svg" alt="Do incidente à estabilidade." width="100%">
 
 ## 🛠️ Competências e tecnologias
 
@@ -84,19 +67,29 @@ Tenho interesse especial por automação, desenvolvimento de ferramentas, análi
 - Dashboards e desenvolvimento de soluções;
 - Integrações e rastreabilidade industrial.
 
-## 🧠 Quem sou além da tecnologia?
+## Olá! Eu sou a Larissa Leiticia 👩‍💻
 
-Sou curiosa, determinada, observadora e movida por desafios. Gosto de entender como as coisas funcionam, investigar problemas e encontrar maneiras melhores de fazer acontecer.
+<p align="center"><img src="assets/digitacao.svg" alt="Sustentação de sistemas industriais (MES), diagnóstico com SQL Server e logs, monitoramento com Zabbix e Grafana, automação com PowerShell." width="640"></p>
 
-Acredito que conhecimento não deve ficar parado: deve ser compartilhado, aplicado e transformado em evolução.
+<p align="center">
+  <a href="https://larissasenap.github.io/"><img src="assets/selos/portfolio.svg" alt="Ver portfólio interativo" height="40"></a>
+  <a href="https://www.linkedin.com/in/larissa-leiticia-6119b51b5"><img src="assets/selos/linkedin.svg" alt="Falar no LinkedIn" height="40"></a>
+</p>
 
-Não tenho a pretensão de saber tudo. Tenho algo que considero ainda mais importante: disposição para aprender, coragem para experimentar e vontade de construir.
+**Analista de Sistemas | Tecnologia, Automação e Soluções Inteligentes**
 
-## 🎯 Meu propósito
+Sou uma profissional movida pela curiosidade, pelo aprendizado contínuo e pelo desafio de transformar problemas em soluções.
 
-Desenvolver soluções tecnológicas que façam a diferença, compartilhar conhecimento e evoluir constantemente como profissional.
+Minha trajetória na tecnologia é construída pela experiência prática, capacidade de adaptação e vontade de ir além do suporte tradicional. Acredito que a tecnologia deve simplificar processos, conectar pessoas e gerar resultados reais.
 
-**Acredito que a melhor versão de uma profissional de tecnologia é aquela que nunca deixa de aprender, questionar e criar.**
+Atualmente, atuo com sustentação de sistemas industriais, no ecossistema de manufatura, trabalhando com análise de incidentes, troubleshooting, integrações, rastreabilidade e continuidade operacional.
+
+Tenho interesse especial por automação, desenvolvimento de ferramentas, análise de dados e soluções que unem tecnologia e inteligência operacional.
+
+<p align="center">
+  <img src="assets/cartao-experiencia.svg" alt="Experiência: 6 experiências em TI desde junho de 2024; cerca de 16 pessoas lideradas em campo." width="400">
+  <img src="assets/cartao-solucoes.svg" alt="Setores e soluções: 3 setores (automotivo, clube esportivo e comércio eletrônico); 2 ferramentas próprias em desenvolvimento." width="400">
+</p>
 
 ## 💡 Projetos em destaque
 
@@ -144,14 +137,19 @@ Estácio, junho de 2025 a julho de 2028
 
 **Cursos:** Introdução à Análise de Dados com Microsoft Power BI; Governança de TIC no contexto da transformação digital; Segurança da Informação; ITIL; Gestão de Pessoas; Leadership Communication.
 
-## 🐍 Minhas contribuições
+## 🧠 Quem sou além da tecnologia?
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-escuro.svg">
-  <img src="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-claro.svg" alt="Cobrinha animada percorrendo o gráfico de contribuições no GitHub." width="100%">
-</picture>
+Sou curiosa, determinada, observadora e movida por desafios. Gosto de entender como as coisas funcionam, investigar problemas e encontrar maneiras melhores de fazer acontecer.
 
-<img src="assets/sinal.svg" alt="Do incidente à estabilidade." width="100%">
+Acredito que conhecimento não deve ficar parado: deve ser compartilhado, aplicado e transformado em evolução.
+
+Não tenho a pretensão de saber tudo. Tenho algo que considero ainda mais importante: disposição para aprender, coragem para experimentar e vontade de construir.
+
+## 🎯 Meu propósito
+
+Desenvolver soluções tecnológicas que façam a diferença, compartilhar conhecimento e evoluir constantemente como profissional.
+
+**Acredito que a melhor versão de uma profissional de tecnologia é aquela que nunca deixa de aprender, questionar e criar.**
 
 ## 📌 Vamos conectar?
 
