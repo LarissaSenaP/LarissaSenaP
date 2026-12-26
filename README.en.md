@@ -1,24 +1,45 @@
 [Português](README.md) | **English**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-escuro.svg">
-  <img src="assets/banner-en-claro.svg" alt="Larissa Sena, Systems Analyst" width="100%">
-</picture>
+<img src="assets/banner.jpg" alt="Banner of Larissa Leiticia, Systems Analyst: industrial systems, monitoring and automation. Main skills: MES, SQL Server, Zabbix, PowerShell, ITIL, ServiceNow, Windows and Microsoft 365, networks and PLC and OPC integrations, data and log analysis, team leadership and management." width="100%">
 
-## About me
+## Hi! I'm Larissa Sena 👩‍💻
 
-I keep critical production systems stable. I investigate incidents, analyze root causes and support MES, traceability and industrial integration systems.
+**Systems Analyst | Technology, Automation and Smart Solutions**
 
-Before that, I led a field support team of about 16 people, focused on SLAs, performance indicators and standardized processes.
+I am driven by curiosity, continuous learning and the challenge of turning problems into solutions.
+
+My path in technology is built on hands-on experience, adaptability and the will to go beyond traditional support. I believe technology should simplify processes, connect people and deliver real results.
+
+I currently support industrial systems in the manufacturing ecosystem, working with incident analysis, troubleshooting, integrations, traceability and operational continuity.
+
+I am especially interested in automation, tool development, data analysis and solutions that bring together technology and operational intelligence.
 
 **[Portfolio](https://larissasenap.github.io/en/)** · **[LinkedIn](https://www.linkedin.com/in/larissa-sena-6119b51b5)**
 
-## What I do
+## 🚀 My technology journey
 
-- Support for industrial and MES systems
-- Incident investigation and root cause analysis
-- Monitoring and automation of IT routines
-- Technical leadership and process improvement
+- Industrial systems and MES;
+- Automation with PowerShell;
+- SQL Server and data analysis;
+- Monitoring with Zabbix;
+- ServiceNow, ITIL and incident management;
+- Infrastructure, Windows and networks;
+- Dashboards and solution development;
+- Integrations and industrial traceability.
+
+## 🧠 Who I am beyond technology
+
+I am curious, determined, observant and driven by challenges. I like to understand how things work, investigate problems and find better ways to get things done.
+
+I believe knowledge should not stand still: it should be shared, applied and turned into progress.
+
+I do not claim to know everything. I have something I consider even more important: the willingness to learn, the courage to experiment and the desire to build.
+
+## 🎯 My purpose
+
+To develop technology solutions that make a difference, share knowledge and keep growing as a professional.
+
+**I believe the best version of a technology professional is the one who never stops learning, questioning and creating.**
 
 ## Featured projects
 
@@ -75,6 +96,9 @@ Estácio, June 2025 to July 2028
 
 **Courses:** Introduction to Data Analysis with Microsoft Power BI; ICT Governance in Digital Transformation; Information Security; ITIL; People Management; Leadership Communication.
 
-## Contact
+## 📌 Let's connect
 
 - LinkedIn: [larissa-sena-6119b51b5](https://www.linkedin.com/in/larissa-sena-6119b51b5)
+- GitHub: [LarissaSenaP](https://github.com/LarissaSenaP)
+
+*Turning knowledge into solutions, challenges into learning and ideas into technology.*

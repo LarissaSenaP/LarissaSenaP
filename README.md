@@ -1,24 +1,45 @@
 **Português** | [English](README.en.md)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-escuro.svg">
-  <img src="assets/banner-pt-claro.svg" alt="Larissa Sena, Analista de Sistemas" width="100%">
-</picture>
+<img src="assets/banner.jpg" alt="Banner de Larissa Leiticia, Analista de Sistemas: sistemas industriais, monitoramento e automação. Principais habilidades: MES, SQL Server, Zabbix, PowerShell, ITIL, ServiceNow, Windows e Microsoft 365, redes e integrações com PLC e OPC, análise de dados e logs, liderança e gestão de equipe." width="100%">
 
-## Sobre mim
+## Olá! Eu sou a Larissa Sena 👩‍💻
 
-Mantenho sistemas críticos de produção estáveis. Investigo incidentes, analiso causa raiz e dou suporte a sistemas MES, de rastreabilidade e de integração industrial.
+**Analista de Sistemas | Tecnologia, Automação e Soluções Inteligentes**
 
-Antes, liderei uma equipe de suporte em campo com cerca de 16 pessoas, com foco em SLAs, indicadores e padronização de processos.
+Sou uma profissional movida pela curiosidade, pelo aprendizado contínuo e pelo desafio de transformar problemas em soluções.
+
+Minha trajetória na tecnologia é construída pela experiência prática, capacidade de adaptação e vontade de ir além do suporte tradicional. Acredito que a tecnologia deve simplificar processos, conectar pessoas e gerar resultados reais.
+
+Atualmente, atuo com sustentação de sistemas industriais, no ecossistema de manufatura, trabalhando com análise de incidentes, troubleshooting, integrações, rastreabilidade e continuidade operacional.
+
+Tenho interesse especial por automação, desenvolvimento de ferramentas, análise de dados e soluções que unem tecnologia e inteligência operacional.
 
 **[Portfólio](https://larissasenap.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/larissa-sena-6119b51b5)**
 
-## Área de atuação
+## 🚀 Minha jornada tecnológica
 
-- Sustentação de sistemas industriais e MES
-- Investigação de incidentes e causa raiz
-- Monitoramento e automação de rotinas de TI
-- Liderança técnica e melhoria de processos
+- Sistemas industriais e MES;
+- Automação com PowerShell;
+- SQL Server e análise de dados;
+- Monitoramento com Zabbix;
+- ServiceNow, ITIL e gestão de incidentes;
+- Infraestrutura, Windows e redes;
+- Dashboards e desenvolvimento de soluções;
+- Integrações e rastreabilidade industrial.
+
+## 🧠 Quem sou além da tecnologia?
+
+Sou curiosa, determinada, observadora e movida por desafios. Gosto de entender como as coisas funcionam, investigar problemas e encontrar maneiras melhores de fazer acontecer.
+
+Acredito que conhecimento não deve ficar parado: deve ser compartilhado, aplicado e transformado em evolução.
+
+Não tenho a pretensão de saber tudo. Tenho algo que considero ainda mais importante: disposição para aprender, coragem para experimentar e vontade de construir.
+
+## 🎯 Meu propósito
+
+Desenvolver soluções tecnológicas que façam a diferença, compartilhar conhecimento e evoluir constantemente como profissional.
+
+**Acredito que a melhor versão de uma profissional de tecnologia é aquela que nunca deixa de aprender, questionar e criar.**
 
 ## Projetos em destaque
 
@@ -75,6 +96,9 @@ Estácio, junho de 2025 a julho de 2028
 
 **Cursos:** Introdução à Análise de Dados com Microsoft Power BI; Governança de TIC no contexto da transformação digital; Segurança da Informação; ITIL; Gestão de Pessoas; Leadership Communication.
 
-## Contato
+## 📌 Vamos conectar?
 
 - LinkedIn: [larissa-sena-6119b51b5](https://www.linkedin.com/in/larissa-sena-6119b51b5)
+- GitHub: [LarissaSenaP](https://github.com/LarissaSenaP)
+
+*Transformando conhecimento em soluções, desafios em aprendizado e ideias em tecnologia.*
