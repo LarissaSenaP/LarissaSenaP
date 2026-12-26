@@ -2,6 +2,13 @@
 
 <img src="assets/banner.jpg" alt="Banner of Larissa Leiticia, Systems Analyst: industrial systems, monitoring and automation. Main skills: MES, SQL Server, Zabbix, PowerShell, ITIL, ServiceNow, Windows and Microsoft 365, networks and PLC and OPC integrations, data and log analysis, team leadership and management." width="100%">
 
+<p align="center"><img src="assets/digitacao-en.svg" alt="Industrial systems support (MES), diagnostics with SQL Server and logs, monitoring with Zabbix and Grafana, automation with PowerShell." width="640"></p>
+
+<p align="center">
+  <a href="https://larissasenap.github.io/en/"><img src="assets/selos/portfolio-en.svg" alt="See interactive portfolio" height="40"></a>
+  <a href="https://www.linkedin.com/in/larissa-sena-6119b51b5"><img src="assets/selos/linkedin-en.svg" alt="Message me on LinkedIn" height="40"></a>
+</p>
+
 ## Hi! I'm Larissa Leiticia 👩‍💻
 
 **Systems Analyst | Technology, Automation and Smart Solutions**
@@ -14,7 +21,49 @@ I currently support industrial systems in the manufacturing ecosystem, working w
 
 I am especially interested in automation, tool development, data analysis and solutions that bring together technology and operational intelligence.
 
-**[Portfolio](https://larissasenap.github.io/en/)** · **[LinkedIn](https://www.linkedin.com/in/larissa-sena-6119b51b5)**
+<p align="center">
+  <img src="assets/cartao-experiencia-en.svg" alt="Experience: 6 roles in IT since June 2024; led about 16 people in field support." width="400">
+  <img src="assets/cartao-solucoes-en.svg" alt="Industries and tools: 3 industries (automotive, sports club and e-commerce); 2 tools of my own in development." width="400">
+</p>
+
+## 🛠️ Skills and technologies
+
+**Industrial systems**
+
+<img src="assets/selos/mes.svg" alt="MES" height="30">
+<img src="assets/selos/producao-en.svg" alt="Production control" height="30">
+<img src="assets/selos/rastreabilidade-en.svg" alt="Industrial traceability" height="30">
+<img src="assets/selos/plc.svg" alt="PLC" height="30">
+<img src="assets/selos/opc.svg" alt="OPC" height="30">
+<img src="assets/selos/continuidade-en.svg" alt="Operational continuity" height="30">
+
+**Data and diagnostics**
+
+<img src="assets/selos/sql-server.svg" alt="SQL Server" height="30">
+<img src="assets/selos/logs-en.svg" alt="Log analysis" height="30">
+<img src="assets/selos/causa-raiz-en.svg" alt="Root cause analysis" height="30">
+<img src="assets/selos/validacao-en.svg" alt="Data validation" height="30">
+
+**Monitoring and ITSM**
+
+<img src="assets/selos/zabbix.svg" alt="Zabbix" height="30">
+<img src="assets/selos/grafana.svg" alt="Grafana" height="30">
+<img src="assets/selos/servicenow.svg" alt="ServiceNow" height="30">
+<img src="assets/selos/jira.svg" alt="Jira" height="30">
+<img src="assets/selos/itil.svg" alt="ITIL" height="30">
+<img src="assets/selos/sla-kpi-en.svg" alt="SLAs and KPIs" height="30">
+<img src="assets/selos/suporte-en.svg" alt="L1, L2 and L3 support" height="30">
+
+**Infrastructure and automation**
+
+<img src="assets/selos/powershell.svg" alt="PowerShell" height="30">
+<img src="assets/selos/windows.svg" alt="Windows" height="30">
+<img src="assets/selos/redes-en.svg" alt="Networking" height="30">
+<img src="assets/selos/microsoft-365.svg" alt="Microsoft 365" height="30">
+<img src="assets/selos/google-workspace.svg" alt="Google Workspace" height="30">
+<img src="assets/selos/html.svg" alt="HTML" height="30">
+<img src="assets/selos/css.svg" alt="CSS" height="30">
+<img src="assets/selos/javascript.svg" alt="JavaScript" height="30">
 
 ## 🚀 My technology journey
 
@@ -41,7 +90,7 @@ To develop technology solutions that make a difference, share knowledge and keep
 
 **I believe the best version of a technology professional is the one who never stops learning, questioning and creating.**
 
-## Featured projects
+## 💡 Featured projects
 
 Demo versions in development, written from scratch with fictional data. The images are illustrations of the interface.
 
@@ -64,21 +113,12 @@ Demo versions in development, written from scratch with fictional data. The imag
   </tr>
 </table>
 
-## In development
+## 🔧 In development
 
 - **Monitoring Center:** validation of network mode, with HTTPS and login.
 - **IT Support Center:** validation on other Windows versions.
 
-## Skills and technologies
-
-| Area | Knowledge |
-|---|---|
-| **Industrial systems** | MES and production control; Industrial traceability; PLC and OPC integrations; Operational continuity |
-| **Data and diagnostics** | SQL Server; Log analysis; Root cause analysis; Data validation |
-| **Monitoring and ITSM** | Zabbix and Grafana; ServiceNow and Jira; ITIL, SLAs and KPIs; L1, L2 and L3 support |
-| **Infrastructure and automation** | Windows and networking; Microsoft 365 and Google Workspace; PowerShell; HTML, CSS and JavaScript dashboards |
-
-## Experience
+## 📈 Experience
 
 | Period | Role | Industry |
 |---|---|---|
@@ -89,12 +129,14 @@ Demo versions in development, written from scratch with fictional data. The imag
 | Jun 2024 – Aug 2025 | Support Technician | E-commerce |
 | Jun 2024 – Jul 2025 | Network Analyst | E-commerce |
 
-## Education
+## 🎓 Education
 
 **Technology degree in Information Technology Management** (in progress)<br>
 Estácio, June 2025 to July 2028
 
 **Courses:** Introduction to Data Analysis with Microsoft Power BI; ICT Governance in Digital Transformation; Information Security; ITIL; People Management; Leadership Communication.
+
+<img src="assets/sinal-en.svg" alt="From incident to stability." width="100%">
 
 ## 📌 Let's connect
 

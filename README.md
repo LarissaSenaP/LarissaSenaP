@@ -2,6 +2,13 @@
 
 <img src="assets/banner.jpg" alt="Banner de Larissa Leiticia, Analista de Sistemas: sistemas industriais, monitoramento e automação. Principais habilidades: MES, SQL Server, Zabbix, PowerShell, ITIL, ServiceNow, Windows e Microsoft 365, redes e integrações com PLC e OPC, análise de dados e logs, liderança e gestão de equipe." width="100%">
 
+<p align="center"><img src="assets/digitacao.svg" alt="Sustentação de sistemas industriais (MES), diagnóstico com SQL Server e logs, monitoramento com Zabbix e Grafana, automação com PowerShell." width="640"></p>
+
+<p align="center">
+  <a href="https://larissasenap.github.io/"><img src="assets/selos/portfolio.svg" alt="Ver portfólio interativo" height="40"></a>
+  <a href="https://www.linkedin.com/in/larissa-sena-6119b51b5"><img src="assets/selos/linkedin.svg" alt="Falar no LinkedIn" height="40"></a>
+</p>
+
 ## Olá! Eu sou a Larissa Leiticia 👩‍💻
 
 **Analista de Sistemas | Tecnologia, Automação e Soluções Inteligentes**
@@ -14,7 +21,49 @@ Atualmente, atuo com sustentação de sistemas industriais, no ecossistema de ma
 
 Tenho interesse especial por automação, desenvolvimento de ferramentas, análise de dados e soluções que unem tecnologia e inteligência operacional.
 
-**[Portfólio](https://larissasenap.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/larissa-sena-6119b51b5)**
+<p align="center">
+  <img src="assets/cartao-experiencia.svg" alt="Experiência: 6 experiências em TI desde junho de 2024; cerca de 16 pessoas lideradas em campo." width="400">
+  <img src="assets/cartao-solucoes.svg" alt="Setores e soluções: 3 setores (automotivo, clube esportivo e comércio eletrônico); 2 ferramentas próprias em desenvolvimento." width="400">
+</p>
+
+## 🛠️ Competências e tecnologias
+
+**Sistemas industriais**
+
+<img src="assets/selos/mes.svg" alt="MES" height="30">
+<img src="assets/selos/producao.svg" alt="Controle de produção" height="30">
+<img src="assets/selos/rastreabilidade.svg" alt="Rastreabilidade industrial" height="30">
+<img src="assets/selos/plc.svg" alt="PLC" height="30">
+<img src="assets/selos/opc.svg" alt="OPC" height="30">
+<img src="assets/selos/continuidade.svg" alt="Continuidade operacional" height="30">
+
+**Dados e diagnóstico**
+
+<img src="assets/selos/sql-server.svg" alt="SQL Server" height="30">
+<img src="assets/selos/logs.svg" alt="Análise de logs" height="30">
+<img src="assets/selos/causa-raiz.svg" alt="Causa raiz" height="30">
+<img src="assets/selos/validacao.svg" alt="Validação de dados" height="30">
+
+**Monitoramento e ITSM**
+
+<img src="assets/selos/zabbix.svg" alt="Zabbix" height="30">
+<img src="assets/selos/grafana.svg" alt="Grafana" height="30">
+<img src="assets/selos/servicenow.svg" alt="ServiceNow" height="30">
+<img src="assets/selos/jira.svg" alt="Jira" height="30">
+<img src="assets/selos/itil.svg" alt="ITIL" height="30">
+<img src="assets/selos/sla-kpi.svg" alt="SLAs e KPIs" height="30">
+<img src="assets/selos/suporte.svg" alt="Suporte N1, N2 e N3" height="30">
+
+**Infraestrutura e automação**
+
+<img src="assets/selos/powershell.svg" alt="PowerShell" height="30">
+<img src="assets/selos/windows.svg" alt="Windows" height="30">
+<img src="assets/selos/redes.svg" alt="Redes" height="30">
+<img src="assets/selos/microsoft-365.svg" alt="Microsoft 365" height="30">
+<img src="assets/selos/google-workspace.svg" alt="Google Workspace" height="30">
+<img src="assets/selos/html.svg" alt="HTML" height="30">
+<img src="assets/selos/css.svg" alt="CSS" height="30">
+<img src="assets/selos/javascript.svg" alt="JavaScript" height="30">
 
 ## 🚀 Minha jornada tecnológica
 
@@ -41,7 +90,7 @@ Desenvolver soluções tecnológicas que façam a diferença, compartilhar conhe
 
 **Acredito que a melhor versão de uma profissional de tecnologia é aquela que nunca deixa de aprender, questionar e criar.**
 
-## Projetos em destaque
+## 💡 Projetos em destaque
 
 Versões demonstrativas em desenvolvimento, escritas do zero e com dados fictícios. As imagens são ilustrações da interface.
 
@@ -64,21 +113,12 @@ Versões demonstrativas em desenvolvimento, escritas do zero e com dados fictíc
   </tr>
 </table>
 
-## Em desenvolvimento
+## 🔧 Em desenvolvimento
 
 - **Central de Monitoramento:** validação do modo em rede, com HTTPS e login.
 - **Central de Suporte de TI:** validação em outras versões do Windows.
 
-## Competências e tecnologias
-
-| Área | Conhecimentos |
-|---|---|
-| **Sistemas industriais** | MES e controle de produção; Rastreabilidade industrial; Integrações com PLC e OPC; Continuidade operacional |
-| **Dados e diagnóstico** | SQL Server; Análise de logs; Causa raiz; Validação de dados |
-| **Monitoramento e ITSM** | Zabbix e Grafana; ServiceNow e Jira; ITIL, SLAs e KPIs; Suporte N1, N2 e N3 |
-| **Infraestrutura e automação** | Windows e redes; Microsoft 365 e Google Workspace; PowerShell; Painéis em HTML, CSS e JavaScript |
-
-## Trajetória
+## 📈 Trajetória
 
 | Período | Cargo | Setor |
 |---|---|---|
@@ -89,12 +129,14 @@ Versões demonstrativas em desenvolvimento, escritas do zero e com dados fictíc
 | jun. 2024 – ago. 2025 | Técnico de Suporte | Comércio eletrônico |
 | jun. 2024 – jul. 2025 | Analista de Redes | Comércio eletrônico |
 
-## Formação
+## 🎓 Formação
 
 **Tecnólogo em Gestão da Tecnologia da Informação** (em andamento)<br>
 Estácio, junho de 2025 a julho de 2028
 
 **Cursos:** Introdução à Análise de Dados com Microsoft Power BI; Governança de TIC no contexto da transformação digital; Segurança da Informação; ITIL; Gestão de Pessoas; Leadership Communication.
+
+<img src="assets/sinal.svg" alt="Do incidente à estabilidade." width="100%">
 
 ## 📌 Vamos conectar?
 
