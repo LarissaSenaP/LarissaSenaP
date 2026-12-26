@@ -1,0 +1,65 @@
+# Gera todo dia a cobrinha que percorre o gráfico de contribuições.
+# O gerador é de terceiros: ele só lê dados, em versão fixada, e não consegue alterar o repositório.
+# A gravação, na branch "output", fica em outra etapa, apenas com comandos do git.
+name: Cobrinha de contribuições
+
+on:
+  schedule:
+    - cron: "37 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/cobrinha.yml]
+
+permissions: {}
+
+concurrency:
+  group: cobrinha
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cobrinha-claro.svg?palette=github-light&color_snake=#1463C4&color_dots=#E3EAEC,#A9E6F2,#5FD0E6,#1C9DB8,#0B4250
+            dist/cobrinha-escuro.svg?palette=github-dark&color_snake=#19C8E6&color_dots=#16232B,#0B4250,#14708A,#2FA9C6,#9BEAF7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cobrinha
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publicar:
+    needs: gerar
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: cobrinha
+          path: baixado
+      - name: Gravar na branch output
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir envio && cd envio
+          for tema in claro escuro; do
+            head -c 4 "../baixado/cobrinha-$tema.svg" | grep -q '<svg'
+            cp "../baixado/cobrinha-$tema.svg" .
+          done
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cobrinha-claro.svg cobrinha-escuro.svg
+          git commit -q -m "Atualiza a cobrinha"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
