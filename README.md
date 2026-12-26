@@ -144,6 +144,13 @@ Estácio, junho de 2025 a julho de 2028
 
 **Cursos:** Introdução à Análise de Dados com Microsoft Power BI; Governança de TIC no contexto da transformação digital; Segurança da Informação; ITIL; Gestão de Pessoas; Leadership Communication.
 
+## 🐍 Minhas contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-escuro.svg">
+  <img src="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-claro.svg" alt="Cobrinha animada percorrendo o gráfico de contribuições no GitHub." width="100%">
+</picture>
+
 <img src="assets/sinal.svg" alt="Do incidente à estabilidade." width="100%">
 
 ## 📌 Vamos conectar?

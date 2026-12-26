@@ -144,6 +144,13 @@ Estácio, June 2025 to July 2028
 
 **Courses:** Introduction to Data Analysis with Microsoft Power BI; ICT Governance in Digital Transformation; Information Security; ITIL; People Management; Leadership Communication.
 
+## 🐍 My contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-escuro.svg">
+  <img src="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-claro.svg" alt="Animated snake moving across the GitHub contribution graph." width="100%">
+</picture>
+
 <img src="assets/sinal-en.svg" alt="From incident to stability." width="100%">
 
 ## 📌 Let's connect
