@@ -7,8 +7,6 @@
   <img src="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-claro.svg" alt="Animated snake moving across the GitHub contribution graph." width="100%">
 </picture>
 
-<img src="assets/sinal-en.svg" alt="From incident to stability." width="100%">
-
 ## 🛠️ Skills and technologies
 
 **Industrial systems**
