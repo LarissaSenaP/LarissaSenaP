@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://larissasenap.github.io/"><img src="assets/selos/portfolio.svg" alt="Ver portfólio interativo" height="40"></a>
-  <a href="https://www.linkedin.com/in/larissa-sena-6119b51b5"><img src="assets/selos/linkedin.svg" alt="Falar no LinkedIn" height="40"></a>
+  <a href="https://www.linkedin.com/in/larissa-leiticia-6119b51b5"><img src="assets/selos/linkedin.svg" alt="Falar no LinkedIn" height="40"></a>
 </p>
 
 ## Olá! Eu sou a Larissa Leiticia 👩‍💻
@@ -155,7 +155,7 @@ Estácio, junho de 2025 a julho de 2028
 
 ## 📌 Vamos conectar?
 
-- LinkedIn: [larissa-sena-6119b51b5](https://www.linkedin.com/in/larissa-sena-6119b51b5)
+- LinkedIn: [larissa-leiticia-6119b51b5](https://www.linkedin.com/in/larissa-leiticia-6119b51b5)
 - GitHub: [LarissaSenaP](https://github.com/LarissaSenaP)
 
 *Transformando conhecimento em soluções, desafios em aprendizado e ideias em tecnologia.*
