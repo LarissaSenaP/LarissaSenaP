@@ -7,8 +7,6 @@
   <img src="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-claro.svg" alt="Cobrinha animada percorrendo o gráfico de contribuições no GitHub." width="100%">
 </picture>
 
-<img src="assets/sinal.svg" alt="Do incidente à estabilidade." width="100%">
-
 ## 🛠️ Competências e tecnologias
 
 **Sistemas industriais**
