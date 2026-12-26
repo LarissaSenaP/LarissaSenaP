@@ -110,7 +110,7 @@ Tenho interesse especial por automação, desenvolvimento de ferramentas, análi
 
 ## 💡 Projetos em destaque
 
-Versões demonstrativas em desenvolvimento, escritas do zero e com dados fictícios. As imagens são ilustrações da interface.
+A Central de Monitoramento e a Central de Suporte de TI são versões demonstrativas em desenvolvimento, escritas do zero. O Painel de Chamados foi criado no ServiceNow. As imagens são ilustrações da interface, com dados fictícios.
 
 <table>
   <tr>
@@ -129,6 +129,17 @@ Versões demonstrativas em desenvolvimento, escritas do zero e com dados fictíc
       <p><strong>Solução:</strong> Um aplicativo para Windows organiza diagnósticos e correções por categoria e gera o relatório do atendimento.</p>
       <p><strong>Demonstra:</strong> PowerShell, Windows, redes e padronização do suporte.</p>
       <p><strong>Em desenvolvimento:</strong> validação em outras versões do Windows.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="420" valign="top">
+      <img src="assets/painel-chamados.svg" alt="Ilustração do painel com dados fictícios: chamados abertos, fechados, backlog, degradações, abertos por dia da semana e fechados por turno.">
+    </td>
+    <td width="420" valign="top">
+      <h3>Painel de Chamados</h3>
+      <p><strong>Problema:</strong> Sem uma visão única, é difícil acompanhar o volume de chamados, o backlog e a carga de cada turno.</p>
+      <p><strong>Solução:</strong> Um painel no ServiceNow reúne chamados abertos e fechados, backlog, degradações e volume por dia e por turno.</p>
+      <p><strong>Demonstra:</strong> ServiceNow, indicadores de ITSM, análise de dados e visualização.</p>
     </td>
   </tr>
 </table>
