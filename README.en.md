@@ -110,7 +110,7 @@ I am especially interested in automation, tool development, data analysis and so
 
 ## 💡 Featured projects
 
-Demo versions in development, written from scratch with fictional data. The images are illustrations of the interface.
+The Monitoring Center and the IT Support Center are demo versions in development, written from scratch. The Ticket Dashboard was built in ServiceNow. The images are illustrations of the interface, with fictional data.
 
 <table>
   <tr>
@@ -129,6 +129,17 @@ Demo versions in development, written from scratch with fictional data. The imag
       <p><strong>Solution:</strong> A Windows application organizes diagnostics and fixes by category and produces the support report.</p>
       <p><strong>Shows:</strong> PowerShell, Windows, networking and support standardization.</p>
       <p><strong>In development:</strong> validation on other Windows versions.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="420" valign="top">
+      <img src="assets/painel-chamados-en.svg" alt="Illustration of the dashboard with fictional data: tickets opened, closed, backlog, degradations, opened by weekday and closed by shift.">
+    </td>
+    <td width="420" valign="top">
+      <h3>Ticket Dashboard</h3>
+      <p><strong>Problem:</strong> Without a single view, it is hard to follow ticket volume, backlog and the load on each shift.</p>
+      <p><strong>Solution:</strong> A ServiceNow dashboard brings together opened and closed tickets, backlog, degradations and volume by day and shift.</p>
+      <p><strong>Shows:</strong> ServiceNow, ITSM metrics, data analysis and visualization.</p>
     </td>
   </tr>
 </table>
