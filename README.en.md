@@ -1,30 +1,13 @@
 [Português](README.md) | **English**
 
-<img src="assets/banner.jpg" alt="Banner of Larissa Leiticia, Systems Analyst: industrial systems, monitoring and automation. Main skills: MES, SQL Server, Zabbix, PowerShell, ITIL, ServiceNow, Windows and Microsoft 365, networks and PLC and OPC integrations, data and log analysis, team leadership and management." width="100%">
+## 🐍 My contributions
 
-<p align="center"><img src="assets/digitacao-en.svg" alt="Industrial systems support (MES), diagnostics with SQL Server and logs, monitoring with Zabbix and Grafana, automation with PowerShell." width="640"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-escuro.svg">
+  <img src="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-claro.svg" alt="Animated snake moving across the GitHub contribution graph." width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://larissasenap.github.io/en/"><img src="assets/selos/portfolio-en.svg" alt="See interactive portfolio" height="40"></a>
-  <a href="https://www.linkedin.com/in/larissa-leiticia-6119b51b5"><img src="assets/selos/linkedin-en.svg" alt="Message me on LinkedIn" height="40"></a>
-</p>
-
-## Hi! I'm Larissa Leiticia 👩‍💻
-
-**Systems Analyst | Technology, Automation and Smart Solutions**
-
-I am driven by curiosity, continuous learning and the challenge of turning problems into solutions.
-
-My path in technology is built on hands-on experience, adaptability and the will to go beyond traditional support. I believe technology should simplify processes, connect people and deliver real results.
-
-I currently support industrial systems in the manufacturing ecosystem, working with incident analysis, troubleshooting, integrations, traceability and operational continuity.
-
-I am especially interested in automation, tool development, data analysis and solutions that bring together technology and operational intelligence.
-
-<p align="center">
-  <img src="assets/cartao-experiencia-en.svg" alt="Experience: 6 roles in IT since June 2024; led about 16 people in field support." width="400">
-  <img src="assets/cartao-solucoes-en.svg" alt="Industries and tools: 3 industries (automotive, sports club and e-commerce); 2 tools of my own in development." width="400">
-</p>
+<img src="assets/sinal-en.svg" alt="From incident to stability." width="100%">
 
 ## 🛠️ Skills and technologies
 
@@ -84,19 +67,29 @@ I am especially interested in automation, tool development, data analysis and so
 - Dashboards and solution development;
 - Integrations and industrial traceability.
 
-## 🧠 Who I am beyond technology
+## Hi! I'm Larissa Leiticia 👩‍💻
 
-I am curious, determined, observant and driven by challenges. I like to understand how things work, investigate problems and find better ways to get things done.
+<p align="center"><img src="assets/digitacao-en.svg" alt="Industrial systems support (MES), diagnostics with SQL Server and logs, monitoring with Zabbix and Grafana, automation with PowerShell." width="640"></p>
 
-I believe knowledge should not stand still: it should be shared, applied and turned into progress.
+<p align="center">
+  <a href="https://larissasenap.github.io/en/"><img src="assets/selos/portfolio-en.svg" alt="See interactive portfolio" height="40"></a>
+  <a href="https://www.linkedin.com/in/larissa-leiticia-6119b51b5"><img src="assets/selos/linkedin-en.svg" alt="Message me on LinkedIn" height="40"></a>
+</p>
 
-I do not claim to know everything. I have something I consider even more important: the willingness to learn, the courage to experiment and the desire to build.
+**Systems Analyst | Technology, Automation and Smart Solutions**
 
-## 🎯 My purpose
+I am driven by curiosity, continuous learning and the challenge of turning problems into solutions.
 
-To develop technology solutions that make a difference, share knowledge and keep growing as a professional.
+My path in technology is built on hands-on experience, adaptability and the will to go beyond traditional support. I believe technology should simplify processes, connect people and deliver real results.
 
-**I believe the best version of a technology professional is the one who never stops learning, questioning and creating.**
+I currently support industrial systems in the manufacturing ecosystem, working with incident analysis, troubleshooting, integrations, traceability and operational continuity.
+
+I am especially interested in automation, tool development, data analysis and solutions that bring together technology and operational intelligence.
+
+<p align="center">
+  <img src="assets/cartao-experiencia-en.svg" alt="Experience: 6 roles in IT since June 2024; led about 16 people in field support." width="400">
+  <img src="assets/cartao-solucoes-en.svg" alt="Industries and tools: 3 industries (automotive, sports club and e-commerce); 2 tools of my own in development." width="400">
+</p>
 
 ## 💡 Featured projects
 
@@ -144,14 +137,19 @@ Estácio, June 2025 to July 2028
 
 **Courses:** Introduction to Data Analysis with Microsoft Power BI; ICT Governance in Digital Transformation; Information Security; ITIL; People Management; Leadership Communication.
 
-## 🐍 My contributions
+## 🧠 Who I am beyond technology
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-escuro.svg">
-  <img src="https://raw.githubusercontent.com/LarissaSenaP/LarissaSenaP/output/cobrinha-claro.svg" alt="Animated snake moving across the GitHub contribution graph." width="100%">
-</picture>
+I am curious, determined, observant and driven by challenges. I like to understand how things work, investigate problems and find better ways to get things done.
 
-<img src="assets/sinal-en.svg" alt="From incident to stability." width="100%">
+I believe knowledge should not stand still: it should be shared, applied and turned into progress.
+
+I do not claim to know everything. I have something I consider even more important: the willingness to learn, the courage to experiment and the desire to build.
+
+## 🎯 My purpose
+
+To develop technology solutions that make a difference, share knowledge and keep growing as a professional.
+
+**I believe the best version of a technology professional is the one who never stops learning, questioning and creating.**
 
 ## 📌 Let's connect
 
